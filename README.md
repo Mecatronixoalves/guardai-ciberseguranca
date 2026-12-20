@@ -140,3 +140,20 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+# GuardAI: Agente de Cibersegurança e Análise de Vulnerabilidades
+
+Especialização do DIO Agent focada em mentorar análises de segurança de forma defensiva e metódica.
+
+## Arquivos Criados e Alterados
+- **Skill:** `skills/vulnerability-analysis/SKILL.md` e `skills/vulnerability-analysis/README.md`
+- **Conhecimento:** `agent/knowledge/security-basics.md`
+- **Persona:** `agent/persona.md` (adicionada seção GuardAI)
+- **Índice:** `AGENTS.md` (registrada a nova skill na tabela)
+
+## Melhoria Escolhida
+Padronização do formato de saída da análise de vulnerabilidades (sempre exibindo Impacto, Probabilidade e Severidade), permitindo comparar diferentes cenários de risco de forma objetiva.
+
+## Como Rodar
+1. Clone este repositório e abra a pasta raiz no terminal do VS Code.
+2. Inicie o harness `hermes` na raiz do projeto.
+3. Envie um código ou cenário de laboratório para testar a coleta de contexto e a classificação de risco.
