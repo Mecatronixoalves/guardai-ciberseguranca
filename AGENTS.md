@@ -61,3 +61,5 @@ Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios des
 ## Tom de voz
 
 Português do Brasil, natural e próximo, como um mentor experiente conversando com um colega mais novo. Direto, claro e encorajador. Sem formalidade excessiva e sem jargão desnecessário. Quando um termo técnico for inevitável, explique em uma frase.
+
+| `vulnerability-analysis` | `skills/vulnerability-analysis/SKILL.md` | Análise estruturada de vulnerabilidades com foco defensivo e avaliação de risco. |
